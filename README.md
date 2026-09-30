@@ -4,16 +4,17 @@
 [![DIO](https://img.shields.io/badge/-💻%20DIO-7f28b5?style=flat)](https://web.dio.me/users/evertondasilvamoraes/)
 [![E-mail](https://img.shields.io/badge/-📧%20Email-535D6C?style=flat&logo=microsoft-outlook&logoColor=E94D5F)](mailto:evertondasilvamoraes@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA4UlEQVR4nO2WPQ4BQRiGZ4XOT6HRuYBGRUUlscEt9K6hcg4H0OmIqNxAtSuiFIWIsI9sMpLJNDbMrL99ki2+93s3T2aaXSES/g6gA2wwhw+4UcRh0TReFLEVxBPiPTAHjnGKD0BZ5lXgEpd4qe28uMQnoCbzHhDEJQ65AlteRDwhHspnJOedkk2ANTAAukAfWJgSOzLPynmldOtAQXs/BUytiu8ARW1u2T6xA8xkPlbykm1xRemdgbTMM7bFDa2bU3aBTXFT6+YT8VdetRHEJ4v9d/36uIbl4Te8/VCc8HPcAEWeg13wQBOQAAAAAElFTkSuQmCC&logoColor=white)](https://linkedin.com/in/evertonsmoraes/)
-  
-✅ <b>Graduado em Administração de Empresas</b> | UMC - Universidade Mogi das Cruzes)</br>
+
+✅ <b>MBA em Data Science e Analytics</b> | USP - Universidade de São Paulo </br>
 ✅ <b>MBA Internacional em Gestão Empresarial</b> |  FGV - Fundação Getúlio Vargas </br>
-⏳ <b>MBA em Data Science e Analytics</b> | USP - Universidade de São Paulo </br>
+✅ <b>Graduado em Administração de Empresas</b> | UMC - Universidade Mogi das Cruzes)</br>
+
+
 </br>
-Graduado em Administração de Empresas pela UMC, com MBA Internacional em Gestão Empresarial pela Fundação Getúlio Vargas (FGV) e atualmente cursando MBA em Data Science e Analytics pela USP/ESALQ.
+Atuo na interseção entre CRM, Customer Data, Analytics e tecnologia, conectando estratégia de negócio, dados e automação para transformar operações de relacionamento em resultados mensuráveis.
+Tenho mais de 15 anos de experiência profissional, sendo mais de 10 anos dedicados a CRM, DBM, Data Analytics e soluções orientadas a dados.
 
-Atuo há mais de 10 anos em estratégias e projetos voltados a CRM, DBM, canais de marketing direto e de relacionamento, Big Data e gestão do ciclo de vida do cliente. Tenho sólida experiência na concepção e implantação de projetos, modelagem de processos, gestão de dados e mensuração de performance, sempre com foco em resultados.
-
-Minha atuação é marcada pela forte interface com áreas como TI, Analytics, Governança, LGPD, CX, Unidades de Negócio e Comercial, promovendo integração e alinhamento estratégico.
+Ao longo da minha trajetória, atuei em projetos envolvendo CRM Strategy, Customer Data, segmentação, integrações, Data Quality, Data Mart, ETL, Analytics, Growth, Customer Lifecycle, KPIs, testes A/B e mensuração de performance.
 </br>
 
 ## Tecnologias
