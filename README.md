@@ -11,10 +11,19 @@
 
 
 </br>
-Atuo na interseção entre CRM, Customer Data, Analytics e tecnologia, conectando estratégia de negócio, dados e automação para transformar operações de relacionamento em resultados mensuráveis.
-Tenho mais de 15 anos de experiência profissional, sendo mais de 10 anos dedicados a CRM, DBM, Data Analytics e soluções orientadas a dados.
+CRM só funciona bem quando o dado é confiável e o resultado é medido. É nisso que trabalho.
 
-Ao longo da minha trajetória, atuei em projetos envolvendo CRM Strategy, Customer Data, segmentação, integrações, Data Quality, Data Mart, ETL, Analytics, Growth, Customer Lifecycle, KPIs, testes A/B e mensuração de performance.
+Na SulAmérica, lidero a frente de Data do CRM e desenvolvi o ecossistema de dados que sustenta a área, com uma base de milhões de clientes. Ele vai da integração das origens à geração de públicos, com regras de LGPD, e à mensuração de conversão e atribuição. Parte dos públicos, que levava horas para ser gerada, hoje sai em minutos. Esse trabalho contribuiu para projetos de redução de churn, aumento de conversão e geração de leads.
+
+São mais de 10 anos em CRM, database marketing e analytics. No PagBank, liderei 8 pessoas em uma operação com mais de 900 entregas por mês. Pela Marketdata, participei do plano de comunicação do lançamento do PagBank.
+
+Sou coautor do projeto "SulAmérica e Gympass: Treinou, Ganhou!", 1º lugar no Prêmio de Inovação em Seguros da CNseg 2023, categoria Comunicação.
+
+Trabalho com SQL, BigQuery, Looker, Data Quality, testes A/B e envio de públicos ao Salesforce Marketing Cloud por API. Tenho MBA em Data Science e Analytics pela USP/Esalq e em Gestão Empresarial pela FGV.
+
+Áreas de interesse:
+CRM Strategy | Customer Data | Salesforce | Data Cloud | Marketing Automation | CRM Analytics | Growth | Customer Lifecycle | Data Analytics | Data Governance | AI | Automation | BigQuery | SQL | Python
+
 </br>
 
 ## Tecnologias
